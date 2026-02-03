@@ -1,0 +1,45 @@
+#Img {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+}
+
+#H1 {
+    margin: 0;
+    font-size: 26px;
+    letter-spacing: -0.5px;
+}
+
+#headerStyle {
+    background: linear-gradient(to right, #1a1a2e, #16213e);
+    color: white;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.6);
+}
+
+#logoContainer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#menuBtn {
+    background: #e94560;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#menuBtn:hover {
+  background: #d63b54;
+}

@@ -1,0 +1,7 @@
+#footerStyle {
+    background: linear-gradient(to right, #1a1a2e, #16213e);
+    color: #aaa;
+    padding: 40px 24px 20px;
+    text-align: center;
+    margin-top: 40px;
+}
